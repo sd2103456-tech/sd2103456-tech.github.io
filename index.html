@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>엑츠29 · 임원규 PD | 영상 기획·촬영·편집</title>
+<meta name="description" content="기획부터 촬영, 편집까지 한 사람이 끝까지. 학교·기관·교회·기업의 기념영상, 홍보영상, 행사 스케치, 기록영상을 만듭니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="엑츠29 · 임원규 PD">
+<meta property="og:description" content="기획부터 촬영, 편집까지 한 사람이 끝까지. 기념·홍보영상, 행사 스케치, 기록영상 작업 모음">
+<meta property="og:image" content="https://i.ytimg.com/vi/_aSZG1xn4L4/maxresdefault.jpg">
+<meta property="og:url" content="https://sd2103456-tech.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --bg:#f6f4ef; --paper:#ffffff; --ink:#1b1b1a; --sub:#5d5a55; --line:#e3dfd6;
+    --dark:#141414; --accent:#b4552d; --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+       background:var(--bg);color:var(--ink);line-height:1.65;word-break:keep-all;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  /* 상단 메뉴 */
+  header{position:sticky;top:0;z-index:20;background:rgba(246,244,239,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .logo{font-weight:800;letter-spacing:-.02em;font-size:18px}
+  .logo span{font-weight:500;color:var(--sub);margin-left:6px;font-size:15px}
+  nav a{margin-left:22px;font-size:15px;color:var(--sub);font-weight:500}
+  nav a:hover{color:var(--ink)}
+
+  /* 첫 화면 */
+  .hero{padding:72px 0 56px}
+  .hero .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
+  .eyebrow{font-size:14px;font-weight:600;color:var(--accent);letter-spacing:.02em;margin-bottom:16px}
+  h1{font-size:44px;line-height:1.28;font-weight:750;letter-spacing:-.035em}
+  .hero p.lead{margin-top:20px;font-size:18px;color:var(--sub)}
+  .btns{margin-top:30px;display:flex;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--ink)}
+  .btn.primary{background:var(--ink);color:#fff}
+  .btn:hover{opacity:.85}
+  .feature{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.14);cursor:pointer;background:#000;aspect-ratio:16/9}
+  .feature img{width:100%;height:100%;object-fit:cover;opacity:.92;transition:opacity .2s}
+  .feature:hover img{opacity:1}
+  .feature .cap{position:absolute;left:0;right:0;bottom:0;padding:18px 20px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+  .feature .cap small{display:block;font-size:13px;opacity:.85}
+  .feature .cap b{font-size:18px;font-weight:650}
+
+  .play{position:absolute;top:50%;left:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center}
+  .play::after{content:"";border-left:20px solid var(--ink);border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+
+  /* 숫자 띠 */
+  .facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+  .facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+  .facts div.f{padding:26px 8px;text-align:center;border-left:1px solid var(--line)}
+  .facts div.f:first-child{border-left:none}
+  .facts b{display:block;font-size:17px;font-weight:700;letter-spacing:-.02em}
+  .facts span{font-size:14px;color:var(--sub)}
+
+  section{padding:88px 0}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:30px;flex-wrap:wrap}
+  h2{font-size:32px;font-weight:750;letter-spacing:-.03em;line-height:1.3}
+  .sec-head p{color:var(--sub);font-size:16px;margin-top:8px}
+
+  /* 분류 버튼 */
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{border:1px solid var(--line);background:var(--paper);padding:9px 16px;border-radius:999px;font-size:15px;font-weight:550;color:var(--sub);cursor:pointer;font-family:inherit}
+  .chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+
+  /* 영상 카드 */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 22px}
+  .card{cursor:pointer}
+  .thumb{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:16/9;background:#ddd}
+  .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+  .card:hover .thumb img{transform:scale(1.04)}
+  .dur{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.78);color:#fff;font-size:12px;font-weight:600;padding:2px 7px;border-radius:5px}
+  .card .tag{margin-top:12px;font-size:13px;font-weight:600;color:var(--accent)}
+  .card h3{font-size:17px;font-weight:650;line-height:1.45;margin-top:3px;letter-spacing:-.015em}
+  .card p{font-size:14px;color:var(--sub);margin-top:4px}
+  .note{margin-top:28px;font-size:14px;color:var(--sub);background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+
+  /* 소개 */
+  .about{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .about .grid{display:grid;grid-template-columns:1fr 1.25fr;gap:56px}
+  .about .intro p{font-size:17px;color:#33312d;margin-top:18px}
+  .points{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .point{border:1px solid var(--line);border-radius:12px;padding:22px;background:var(--bg)}
+  .point b{display:block;font-size:17px;font-weight:700;margin-bottom:6px;letter-spacing:-.015em}
+  .point p{font-size:15px;color:var(--sub)}
+
+  .fields{margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:56px}
+  h4{font-size:15px;font-weight:700;color:var(--accent);margin-bottom:14px;letter-spacing:.01em}
+  .taglist{display:flex;flex-wrap:wrap;gap:8px}
+  .taglist span{border:1px solid var(--line);border-radius:8px;padding:7px 12px;font-size:15px;background:var(--bg)}
+  table.gear{width:100%;border-collapse:collapse;font-size:15px}
+  table.gear th{width:64px;text-align:left;font-weight:600;color:var(--sub);vertical-align:top;padding:8px 0}
+  table.gear td{padding:8px 0;border-bottom:1px solid var(--line)}
+  table.gear tr:last-child td{border-bottom:none}
+
+  /* 진행 순서 */
+  .steps{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;counter-reset:s}
+  .step{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 16px}
+  .step::before{counter-increment:s;content:"0" counter(s);display:block;font-size:13px;font-weight:700;color:var(--accent);margin-bottom:8px}
+  .step b{display:block;font-size:16px;font-weight:700}
+  .step p{font-size:14px;color:var(--sub);margin-top:6px;line-height:1.55}
+
+  /* 문의 */
+  .contact{background:var(--dark);color:#f2f0ea}
+  .contact h2{color:#fff}
+  .contact .lead{color:#bdb8ae;margin-top:12px;font-size:17px}
+  .clist{margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .citem{border:1px solid #333;border-radius:12px;padding:22px;display:block}
+  a.citem:hover{border-color:#777}
+  .citem small{display:block;color:#9d988e;font-size:13px;margin-bottom:6px}
+  .citem b{font-size:18px;font-weight:650;letter-spacing:-.01em;word-break:break-all}
+
+  footer{background:var(--dark);color:#8f8a80;font-size:13px;border-top:1px solid #2a2a2a}
+  footer .wrap{padding-top:26px;padding-bottom:34px;line-height:1.9}
+
+  /* 영상 재생 창 */
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.86);z-index:50;display:none;align-items:center;justify-content:center;padding:20px}
+  .modal.open{display:flex}
+  .modal .box{width:min(1100px,100%)}
+  .modal .frame{position:relative;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden}
+  .modal iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .modal .mtitle{color:#fff;margin-top:14px;font-size:17px;font-weight:600;display:flex;justify-content:space-between;gap:16px;align-items:center}
+  .modal .mtitle a{font-size:14px;color:#bbb;font-weight:500;white-space:nowrap}
+  .close{position:fixed;top:16px;right:20px;width:44px;height:44px;border-radius:50%;border:none;background:rgba(255,255,255,.15);color:#fff;font-size:24px;cursor:pointer;line-height:44px}
+
+  @media (max-width:900px){
+    h1{font-size:34px}
+    .hero{padding:44px 0 40px}
+    .hero .grid,.about .grid,.fields{grid-template-columns:1fr;gap:34px}
+    .cards{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:repeat(3,1fr)}
+    .facts .wrap{grid-template-columns:1fr 1fr}
+    .facts div.f:nth-child(3){border-left:none}
+    .facts div.f:nth-child(n+3){border-top:1px solid var(--line)}
+    .clist{grid-template-columns:1fr}
+    section{padding:64px 0}
+  }
+  @media (max-width:560px){
+    nav a{margin-left:14px;font-size:14px}
+    .logo span{display:none}
+    h1{font-size:29px}
+    h2{font-size:26px}
+    .hero p.lead{font-size:16px}
+    .cards{grid-template-columns:1fr}
+    .points{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">엑츠29<span>임원규 PD</span></a>
+    <nav>
+      <a href="#works">작업 영상</a>
+      <a href="#about">소개</a>
+      <a href="#contact">문의</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap grid">
+      <div>
+        <div class="eyebrow">영상 기획 · 촬영 · 편집</div>
+        <h1>처음 나눈 이야기가<br>끝까지 담기는 영상</h1>
+        <p class="lead">안녕하세요, 엑츠29 임원규 PD입니다.<br>학교·기관·교회·기업의 기념영상, 홍보영상, 행사 스케치, 기록영상을 기획부터 촬영, 편집까지 직접 만듭니다.</p>
+        <div class="btns">
+          <a class="btn primary" href="#works">작업 영상 보기</a>
+          <a class="btn" href="#contact">문의하기</a>
+        </div>
+      </div>
+      <div class="feature" data-id="_aSZG1xn4L4" data-title="고신대학교 개교 80주년 기념영상">
+        <img src="https://i.ytimg.com/vi/_aSZG1xn4L4/maxresdefault.jpg" alt="고신대학교 개교 80주년 기념영상">
+        <div class="play"></div>
+        <div class="cap"><small>대표 작업</small><b>고신대학교 개교 80주년 기념영상</b></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div class="wrap">
+      <div class="f"><b>기획 · 촬영 · 편집</b><span>한 사람이 끝까지</span></div>
+      <div class="f"><b>학교 · 기관 · 교회</b><span>주요 작업 분야</span></div>
+      <div class="f"><b>시네마 카메라 · 드론</b><span>자체 보유 장비</span></div>
+      <div class="f"><b>세종 기반</b><span>전국 촬영 가능</span></div>
+    </div>
+  </div>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>작업 영상</h2>
+          <p>눌러서 바로 보실 수 있어요.</p>
+        </div>
+        <div class="chips" id="chips"></div>
+      </div>
+      <div class="cards" id="cards"></div>
+      <div class="note" id="gradNote" hidden>졸업영상 샘플은 제작 예시입니다. 영상 속 학교, 학생, 이름, 편지 내용은 모두 가상이며, 사진은 예시용으로 만든 AI 이미지입니다. 실제 제작은 보내주신 사진과 영상, 문구로 구성합니다.</div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <div class="grid">
+        <div class="intro">
+          <h2>소개</h2>
+          <p>행사 현장을 기록하고, 기관의 역사를 정리하고, 학교와 교회의 이야기를 영상으로 만들어 왔습니다. 지금은 CTS기독교TV 프로그램 편집과 함께 학교, 대학, 기관, 교회의 영상을 직접 맡아 만들고 있습니다.</p>
+          <p>상담부터 최종 납품까지 같은 사람이 맡습니다. 중간에 전달되는 과정이 없으니, 처음 말씀하신 의도가 흐려지지 않고 영상에 그대로 담깁니다.</p>
+        </div>
+        <div class="points">
+          <div class="point"><b>구성이 먼저입니다</b><p>촬영 전에 무엇을 왜 찍을지 구성안부터 정리합니다. 장면을 나열하지 않고 이야기가 흐르도록 만듭니다.</p></div>
+          <div class="point"><b>한 사람이 끝까지</b><p>기획, 촬영, 편집을 모두 직접 합니다. 현장에서 본 것을 편집에서 놓치지 않습니다.</p></div>
+          <div class="point"><b>읽히는 자막과 화면</b><p>자막과 그래픽은 충분히 읽힐 만큼 머물게 하고, 화면은 깔끔하게 정리합니다.</p></div>
+          <div class="point"><b>나레이션까지 한 번에</b><p>나레이션 원고, 자막, 모션그래픽까지 함께 준비합니다. AI는 받아쓰기와 자막 작업을 돕는 도구로만 씁니다.</p></div>
+        </div>
+      </div>
+
+      <div class="fields">
+        <div>
+          <h4>작업 분야</h4>
+          <div class="taglist">
+            <span>개교·창립 기념영상</span><span>학교·기관 홍보영상</span><span>행사 스케치</span>
+            <span>사업 기록·결과 영상</span><span>인터뷰·다큐멘터리</span><span>교회 영상</span>
+            <span>결혼식 본식 영상</span><span>졸업영상</span><span>송년·종무식 영상</span>
+          </div>
+        </div>
+        <div>
+          <h4>보유 장비</h4>
+          <table class="gear">
+            <tr><th>촬영</th><td>Sony FX3 2대 · Sony a7S III 2대 · Sony FDR-AX700</td></tr>
+            <tr><th>항공</th><td>DJI Mavic 4 Pro · DJI Mini 2</td></tr>
+            <tr><th>음향</th><td>DJI Mic 2 무선 마이크</td></tr>
+            <tr><th>편집</th><td>Adobe Premiere Pro · After Effects</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>진행 순서</h2><p>처음 연락부터 납품까지 이렇게 진행합니다.</p></div></div>
+      <div class="steps">
+        <div class="step"><b>상담</b><p>목적, 일정, 분량, 예산을 함께 정리합니다.</p></div>
+        <div class="step"><b>구성안</b><p>무엇을 어떤 순서로 보여 줄지 먼저 확인받습니다.</p></div>
+        <div class="step"><b>촬영</b><p>행사와 인터뷰, 필요하면 항공 촬영까지 합니다.</p></div>
+        <div class="step"><b>편집</b><p>자막, 나레이션, 음악을 넣어 첫 편집본을 보내드립니다.</p></div>
+        <div class="step"><b>수정</b><p>보시고 말씀하신 부분을 고쳐서 다시 보내드립니다.</p></div>
+        <div class="step"><b>납품</b><p>용도에 맞는 파일로 전달합니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>영상 문의</h2>
+      <p class="lead">행사 날짜와 원하시는 영상 내용을 알려 주시면 일정과 견적을 안내해 드립니다.<br>세종·대전·충청권은 출장비 없이 찾아갑니다.</p>
+      <div class="clist">
+        <a class="citem" href="tel:01049272918"><small>전화</small><b>010-4927-2918</b></a>
+        <a class="citem" href="mailto:sd21034@hanmail.net?subject=%EC%98%81%EC%83%81%20%EC%A0%9C%EC%9E%91%20%EB%AC%B8%EC%9D%98"><small>이메일</small><b>sd21034@hanmail.net</b></a>
+        <div class="citem"><small>지역</small><b>세종 기반 · 전국 촬영</b></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    엑츠29(acts29) · 대표 임원규 · 사업자등록번호 232-13-01606<br>
+    방송영상독립제작사 신고 제12887호 · 세종특별자치시
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <button class="close" id="closeBtn" aria-label="닫기">×</button>
+  <div class="box">
+    <div class="frame" id="frame"></div>
+    <div class="mtitle"><span id="mtitle"></span><a id="ylink" href="#" target="_blank" rel="noopener">유튜브에서 보기</a></div>
+  </div>
+</div>
+
+<script>
+const WORKS = [
+  {id:"_aSZG1xn4L4", cat:"기념·홍보", title:"고신대학교 개교 80주년 기념영상", sub:"대학 기념영상", d:271},
+  {id:"EcqGGNdTMXo", cat:"기념·홍보", title:"일신여자중학교 학교 홍보영상", sub:"학교 홍보영상 · 2026", d:304},
+  {id:"6GLyMv4UKiU", cat:"기념·홍보", title:"저출생대책국민운동본부 3주년 기념영상", sub:"단체 기념영상", d:285},
+  {id:"mj1zYG-urOQ", cat:"기념·홍보", title:"DMZ 생생누리 홍보영상", sub:"축제 홍보영상 · 2025", d:76},
+  {id:"bow2qwOKMjE", cat:"기념·홍보", title:"산불 피해 지원 캠페인 스팟", sub:"캠페인 영상 · 2025", d:62},
+  {id:"1w-WW7Ru1O0", cat:"기록영상", title:"한국과학기술한림원 스웨덴 해외연수 기록영상", sub:"해외 연수 기록 · 2026", d:862},
+  {id:"B8cWtHYCIc8", cat:"기록영상", title:"문화예술교육사 현장역량강화사업 기록영상", sub:"사업 기록영상 · 2025", d:374},
+  {id:"BhSIUxRxgHc", cat:"기록영상", title:"한글예술인 양성 지원사업 기록영상", sub:"사업 기록영상 · 2025", d:209},
+  {id:"iw-xWYtJqP0", cat:"행사 스케치", title:"숲속음악회 행사 스케치", sub:"음악회 · 2025", d:306},
+  {id:"4kLZafbWGG8", cat:"행사 스케치", title:"2025 유학생의 밤 행사 스케치", sub:"대학 행사 · 2025", d:324},
+  {id:"D0NL2mfbB3c", cat:"행사 스케치", title:"KAIST 전기및전자공학부 GSLP 프로그램 스케치", sub:"교육 프로그램 · 2025", d:170},
+  {id:"xD4VDXTZyhM", cat:"행사 스케치", title:"한국재난안전산업협회 스케치", sub:"협회 행사", d:262, thumb:"hqdefault"},
+  {id:"M_14ffHbkqc", cat:"행사 스케치", title:"학교법인 고려학원 총회 영상", sub:"총회 영상 · 2026", d:264},
+  {id:"q88j5Z74C4U", cat:"행사 스케치", title:"명랑운동회 행사 스케치", sub:"운동회 · 2026", d:532},
+  {id:"FYy6bs6LNhg", cat:"결혼식", title:"결혼식 본식 영상", sub:"입장부터 단체사진까지 여러 대의 카메라로", d:1146},
+  {id:"HFAcSnW53Vo", cat:"졸업영상", title:"초등학교 졸업영상 샘플 A (기본형)", sub:"제작 예시 · 가상의 학교와 학생", d:416},
+  {id:"cPXSzvoQ6n4", cat:"졸업영상", title:"초등학교 졸업영상 샘플 B (브라이트형)", sub:"제작 예시 · 가상의 학교와 학생", d:240}
+];
+const CATS = ["전체","기념·홍보","행사 스케치","기록영상","결혼식","졸업영상"];
+const fmt = s => s==null ? "" : Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+const cardsEl = document.getElementById("cards"), chipsEl = document.getElementById("chips");
+
+function render(cat){
+  const list = WORKS.filter(w => cat==="전체" || w.cat===cat);
+  cardsEl.innerHTML = list.map(w => `
+    <div class="card" data-id="${w.id}" data-title="${w.title}">
+      <div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/${w.id}/${w.thumb||"maxresdefault"}.jpg" alt="${w.title}">${w.d?`<span class="dur">${fmt(w.d)}</span>`:""}</div>
+      <div class="tag">${w.cat}</div>
+      <h3>${w.title}</h3>
+      <p>${w.sub}</p>
+    </div>`).join("");
+  document.getElementById("gradNote").hidden = !(cat==="전체" || cat==="졸업영상");
+  [...chipsEl.children].forEach(c => c.classList.toggle("on", c.textContent===cat));
+}
+chipsEl.innerHTML = CATS.map(c => `<button class="chip" type="button">${c}</button>`).join("");
+chipsEl.addEventListener("click", e => { if(e.target.classList.contains("chip")) render(e.target.textContent); });
+render("전체");
+
+const modal = document.getElementById("modal"), frame = document.getElementById("frame");
+function openVideo(id, title){
+  frame.innerHTML = `<iframe src="https://www.youtube.com/embed/${id}?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${title}"></iframe>`;
+  document.getElementById("mtitle").textContent = title;
+  document.getElementById("ylink").href = "https://youtu.be/"+id;
+  modal.classList.add("open"); document.body.style.overflow="hidden";
+}
+function closeVideo(){ modal.classList.remove("open"); frame.innerHTML=""; document.body.style.overflow=""; }
+document.addEventListener("click", e => {
+  const c = e.target.closest(".card,.feature");
+  if(c) openVideo(c.dataset.id, c.dataset.title);
+});
+document.getElementById("closeBtn").onclick = closeVideo;
+modal.addEventListener("click", e => { if(e.target===modal) closeVideo(); });
+document.addEventListener("keydown", e => { if(e.key==="Escape") closeVideo(); });
+</script>
+</body>
+</html>
