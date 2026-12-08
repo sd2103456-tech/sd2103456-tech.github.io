@@ -35,18 +35,22 @@
   nav a:hover{color:var(--ink)}
 
   /* 첫 화면 */
-  .hero{padding:72px 0 56px}
-  .hero .grid{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+  .hero{padding:52px 0 48px}
+  .hero .grid{display:grid;grid-template-columns:1.45fr 1fr;gap:44px;align-items:center}
   .eyebrow{font-size:14px;font-weight:600;color:var(--accent);letter-spacing:.02em;margin-bottom:16px}
   h1{font-size:44px;line-height:1.28;font-weight:750;letter-spacing:-.035em}
   .hero p.lead{margin-top:20px;font-size:18px;color:var(--sub)}
   .hero p.lead strong{color:var(--ink);font-weight:600}
   .partners{margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
   .plabel{font-size:12.5px;font-weight:700;color:var(--accent);letter-spacing:.02em;margin-bottom:6px}
-  .pnames{font-size:13.5px;line-height:1.85;color:var(--sub)}
+  .pg{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:5px 0;border-top:1px solid var(--line)}
+  .pg:first-child{border-top:none;padding-top:2px}
+  .pl{font-size:12.5px;font-weight:650;color:var(--ink);opacity:.8;padding-top:2px;white-space:nowrap}
+  .pnames{font-size:13.5px;line-height:1.7;color:var(--sub)}
   .pnames span{white-space:nowrap}
   .pnames span:not(:last-child)::after{content:"·";margin:0 7px;color:#bdb7ac}
   .btns{margin-top:30px;display:flex;gap:10px;flex-wrap:wrap}
+  .hero-right .btns{margin-top:22px}
   .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--ink)}
   .btn.primary{background:var(--ink);color:#fff}
   .btn:hover{opacity:.85}
@@ -153,6 +157,7 @@
   }
   @media (max-width:560px){
     nav a{margin-left:14px;font-size:14px}
+    .pg{grid-template-columns:1fr;gap:1px;padding:8px 0}
     .logo span{display:none}
     h1{font-size:29px}
     h2{font-size:26px}
@@ -185,17 +190,26 @@
         <p class="lead">안녕하세요, 엑츠29 임원규 PD입니다.<br>한 해에도 <strong>KAIST, 한국과학기술한림원, 국가인재개발원</strong> 등 여러 기관의 영상을 맡고 있으며, <strong>KBS, CTS</strong> 등 방송 분야에서도 활동해 왔습니다. 그&nbsp;밖에도 많은 기관, 업체와 함께했습니다.</p>
         <div class="partners" id="clients">
           <div class="plabel">함께한 곳</div>
-          <p class="pnames"><span>KBS</span><span>CTS기독교TV</span><span>아시아뉴스통신</span><span>KAIST</span><span>한국과학기술한림원</span><span>한국전자통신연구원(ETRI)</span><span>국가핵융합연구소</span><span>한국화학연구원</span><span>에트리홀딩스</span><span>국가인재개발원</span><span>통일교육원</span><span>남북통합문화센터</span><span>서울시복지재단</span><span>농림수산식품교육문화정보원</span><span>충청북도체육회</span><span>의성군</span><span>충남대학교병원</span><span>청주기적의도서관</span><span>계룡스파텔</span><span>초록우산 어린이재단</span><span>엔젤스헤이븐</span><span>행복한출생 든든한미래</span><span>저출생대책국민운동본부</span><span>한국재난안전산업협회</span><span>목회데이터연구소</span><span>고신대학교</span><span>학교법인 고려학원</span><span>신한대학교</span><span>군산대학교</span><span>충북대학교</span><span>동서울대학교</span><span>부산외국어대학교</span><span>한일장신대학교</span><span>일신여자중학교</span><span>아이엠재활학교</span><span>전인기독학교</span><span>다사리학교</span><span>한화갤러리아</span><span>아워홈</span><span>삼성화재애니카손해사정</span><span>한국하우톤</span><span>엔에스텍</span><span>국제종합기계</span><span>동산실업</span><span>아트포레</span><span>한국중앙교회</span><span>새로남교회</span><span>포도원교회</span><span>물맷돌중앙교회</span><span>당진동일교회 외 전국 40여 교회</span></p>
+          <div class="pgroups">
+            <div class="pg"><div class="pl">방송 · 언론</div><p class="pnames"><span>KBS</span><span>CTS기독교TV</span><span>아시아뉴스통신</span></p></div>
+            <div class="pg"><div class="pl">연구 · 과학</div><p class="pnames"><span>KAIST</span><span>한국과학기술한림원</span><span>한국전자통신연구원(ETRI)</span><span>국가핵융합연구소</span><span>한국화학연구원</span><span>에트리홀딩스</span></p></div>
+            <div class="pg"><div class="pl">공공기관 · 재단</div><p class="pnames"><span>국가인재개발원</span><span>통일교육원</span><span>남북통합문화센터</span><span>서울시복지재단</span><span>농림수산식품교육문화정보원</span><span>충청북도체육회</span><span>의성군</span><span>충남대학교병원</span><span>청주기적의도서관</span><span>계룡스파텔</span><span>초록우산 어린이재단</span><span>엔젤스헤이븐</span><span>행복한출생 든든한미래</span><span>저출생대책국민운동본부</span><span>한국재난안전산업협회</span><span>목회데이터연구소</span></p></div>
+            <div class="pg"><div class="pl">대학 · 학교</div><p class="pnames"><span>고신대학교</span><span>학교법인 고려학원</span><span>신한대학교</span><span>군산대학교</span><span>충북대학교</span><span>동서울대학교</span><span>부산외국어대학교</span><span>한일장신대학교</span><span>일신여자중학교</span><span>아이엠재활학교</span><span>전인기독학교</span><span>다사리학교</span></p></div>
+            <div class="pg"><div class="pl">기업</div><p class="pnames"><span>한화갤러리아</span><span>아워홈</span><span>삼성화재애니카손해사정</span><span>한국하우톤</span><span>엔에스텍</span><span>국제종합기계</span><span>동산실업</span><span>아트포레</span></p></div>
+            <div class="pg"><div class="pl">교회</div><p class="pnames"><span>한국중앙교회</span><span>새로남교회</span><span>포도원교회</span><span>물맷돌중앙교회</span><span>당진동일교회 외 전국 40여 교회</span></p></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="feature" data-id="_aSZG1xn4L4" data-title="고신대학교 개교 80주년 기념영상">
+          <img src="https://i.ytimg.com/vi/_aSZG1xn4L4/maxresdefault.jpg" alt="고신대학교 개교 80주년 기념영상">
+          <div class="play"></div>
+          <div class="cap"><small>대표 작업</small><b>고신대학교 개교 80주년 기념영상</b></div>
         </div>
         <div class="btns">
           <a class="btn primary" href="#works">작업 영상 보기</a>
           <a class="btn" href="#contact">문의하기</a>
         </div>
-      </div>
-      <div class="feature" data-id="_aSZG1xn4L4" data-title="고신대학교 개교 80주년 기념영상">
-        <img src="https://i.ytimg.com/vi/_aSZG1xn4L4/maxresdefault.jpg" alt="고신대학교 개교 80주년 기념영상">
-        <div class="play"></div>
-        <div class="cap"><small>대표 작업</small><b>고신대학교 개교 80주년 기념영상</b></div>
       </div>
     </div>
   </div>
