@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>엑츠29 임원규 | 믿고 맡길 수 있는 15년차 프리랜서 PD</title>
-<meta name="description" content="믿고 맡길 수 있는 15년차 프리랜서 PD. KAIST, 한국과학기술한림원, 국가인재개발원 등 여러 기관과 KBS, CTS 등 방송 분야에서 활동해 왔습니다.">
+<title>엑츠29 임원규 | 13년 경력 + AI가 더해져 더 좋은 영상을 만듭니다</title>
+<meta name="description" content="13년 경력에 AI가 더해져 더 좋은 영상을 만듭니다. KAIST, 한국과학기술한림원, 국가인재개발원 등 여러 기관과 KBS, CTS 등 방송 분야에서 활동해 왔습니다.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="믿고 맡길 수 있는 15년차 프리랜서 PD · 엑츠29 임원규">
+<meta property="og:title" content="13년 경력 + AI가 더해져 더 좋은 영상을 만듭니다 · 엑츠29 임원규">
 <meta property="og:description" content="KAIST, 한국과학기술한림원, 국가인재개발원, KBS, CTS 등과 함께한 영상 작업 모음">
 <meta property="og:image" content="https://i.ytimg.com/vi/_aSZG1xn4L4/maxresdefault.jpg">
 <meta property="og:url" content="https://sd2103456-tech.github.io/">
@@ -19,9 +19,9 @@
     --dark:#141414; --accent:#b4552d; --radius:14px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
   body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
-       background:var(--bg);color:var(--ink);line-height:1.65;word-break:keep-all;-webkit-font-smoothing:antialiased}
+       background:var(--bg);color:var(--ink);line-height:1.65;word-break:keep-all;-webkit-font-smoothing:antialiased;overflow-x:clip}
   a{color:inherit;text-decoration:none}
   img{display:block;max-width:100%}
   .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
@@ -36,7 +36,10 @@
 
   /* 첫 화면 */
   .hero{padding:52px 0 48px}
-  .hero .grid{display:grid;grid-template-columns:1.45fr 1fr;gap:44px;align-items:center}
+  .hero .grid{display:grid;grid-template-columns:1.45fr 1fr;grid-template-areas:"text right" "partners right";column-gap:44px;row-gap:0;align-items:center}
+  .hero-text{grid-area:text}
+  .hero .partners{grid-area:partners;align-self:start}
+  .hero-right{grid-area:right}
   .eyebrow{font-size:14px;font-weight:600;color:var(--accent);letter-spacing:.02em;margin-bottom:16px}
   h1{font-size:44px;line-height:1.28;font-weight:750;letter-spacing:-.035em}
   .hero p.lead{margin-top:20px;font-size:18px;color:var(--sub)}
@@ -146,6 +149,9 @@
     h1{font-size:34px}
     .hero{padding:44px 0 40px}
     .hero .grid,.about .grid,.fields{grid-template-columns:1fr;gap:34px}
+    /* 한 줄로 쌓일 때: 제목·소개 → 대표 영상 → 함께한 곳 순서 */
+    .hero .grid{grid-template-areas:"text" "right" "partners";row-gap:30px}
+    .hero .partners{margin-top:0}
     .cards{grid-template-columns:1fr 1fr}
     .steps{grid-template-columns:repeat(3,1fr)}
     .facts .wrap{grid-template-columns:1fr 1fr}
@@ -155,16 +161,60 @@
     .pnames{font-size:13px}
     section{padding:64px 0}
   }
+  /* 핸드폰: 한 화면에 많이 보이도록 촘촘하게 */
   @media (max-width:560px){
-    nav a{margin-left:14px;font-size:14px}
-    .pg{grid-template-columns:1fr;gap:1px;padding:8px 0}
+    .wrap{padding:0 18px}
+    header .wrap{height:54px}
+    .logo{font-size:17px}
+    nav a{margin-left:16px;font-size:14px}
     .logo span{display:none}
-    h1{font-size:29px}
-    h2{font-size:26px}
-    .hero p.lead{font-size:16px}
-    .cards{grid-template-columns:1fr}
-    .points{grid-template-columns:1fr}
-    .steps{grid-template-columns:1fr 1fr}
+    .hero{padding:26px 0 36px}
+    .hero .grid{row-gap:22px}
+    .eyebrow{font-size:13px;margin-bottom:10px}
+    h1{font-size:clamp(23px,7.3vw,31px);line-height:1.34}
+    h2{font-size:24px}
+    .hero p.lead{font-size:15px;margin-top:14px;line-height:1.7}
+    .hero-right .btns{margin-top:14px}
+    .btn{padding:11px 20px;font-size:14px}
+    .feature .cap{padding:12px 14px}
+    .feature .cap small{font-size:12px}
+    .feature .cap b{font-size:15.5px}
+    .play{width:56px;height:56px;margin:-28px 0 0 -28px}
+    .play::after{border-left-width:17px;border-top-width:10px;border-bottom-width:10px;margin-left:4px}
+    .partners{padding-top:14px}
+    .pg{display:block;padding:7px 0}
+    .pl{display:inline;font-size:12.5px;font-weight:700;opacity:1;margin-right:8px}
+    .pnames{display:inline;font-size:12.5px;line-height:1.75}
+    .facts div.f{padding:16px 6px}
+    .facts b{font-size:15px}
+    .facts span{font-size:12.5px}
+    section{padding:50px 0}
+    .sec-head{margin-bottom:20px;gap:14px}
+    .sec-head p{font-size:14.5px;margin-top:4px}
+    .chips{gap:6px}
+    .chip{padding:7px 13px;font-size:13.5px}
+    .cards{grid-template-columns:1fr 1fr;gap:20px 12px}
+    .thumb{border-radius:8px}
+    .dur{font-size:11px;padding:1px 5px;right:6px;bottom:6px}
+    .card .tag{margin-top:8px;font-size:11.5px}
+    .card h3{font-size:14.5px;line-height:1.4}
+    .card p{font-size:12.5px;line-height:1.5}
+    .note{font-size:13px;padding:12px 14px;margin-top:22px}
+    .about .intro p{font-size:15.5px;margin-top:12px}
+    .points{grid-template-columns:1fr;gap:10px}
+    .point{padding:16px 18px}
+    .point b{font-size:16px;margin-bottom:4px}
+    .point p{font-size:14px}
+    .fields{margin-top:36px;gap:28px}
+    .taglist{gap:6px}
+    .taglist span{font-size:13.5px;padding:6px 10px}
+    table.gear{font-size:14px}
+    .steps{grid-template-columns:1fr 1fr;gap:10px}
+    .step{padding:14px}
+    .step b{font-size:15px}
+    .step p{font-size:13px}
+    .modal{padding:12px}
+    .modal .mtitle{font-size:15px}
   }
 </style>
 </head>
@@ -183,11 +233,12 @@
 <main id="top">
   <div class="hero">
     <div class="wrap grid">
-      <div>
+      <div class="hero-text">
         <div class="eyebrow">영상 기획 · 촬영 · 편집</div>
-        <h1>믿고 맡길 수 있는<br>15년차 프리랜서 PD</h1>
+        <h1>13년 경력&nbsp;+&nbsp;AI가 더해져<br>더 좋은 영상을 만듭니다</h1>
         <p class="lead">안녕하세요, 엑츠29 임원규 PD입니다.<br>한 해에도 <strong>KAIST, 한국과학기술한림원, 국가인재개발원</strong> 등 여러 기관의 영상을 맡고 있으며, <strong>KBS, CTS</strong> 등 방송 분야에서도 활동해 왔습니다. 그&nbsp;밖에도 많은 기관, 업체와 함께했습니다.</p>
-        <div class="partners" id="clients">
+      </div>
+      <div class="partners" id="clients">
           <div class="plabel">함께한 곳</div>
           <div class="pgroups">
             <div class="pg"><div class="pl">방송 · 언론</div><p class="pnames"><span>KBS</span><span>CTS기독교TV</span><span>아시아뉴스통신</span></p></div>
@@ -197,7 +248,6 @@
             <div class="pg"><div class="pl">기업</div><p class="pnames"><span>한화갤러리아</span><span>아워홈</span><span>삼성화재애니카손해사정</span><span>한국하우톤</span><span>엔에스텍</span><span>국제종합기계</span><span>동산실업</span><span>아트포레</span></p></div>
             <div class="pg"><div class="pl">교회</div><p class="pnames"><span>한국중앙교회</span><span>새로남교회</span><span>포도원교회</span><span>물맷돌중앙교회</span><span>당진동일교회 외 전국 40여 교회</span></p></div>
           </div>
-        </div>
       </div>
       <div class="hero-right">
         <div class="feature" data-id="_aSZG1xn4L4" data-title="고신대학교 개교 80주년 기념영상">
@@ -346,7 +396,7 @@ render("전체");
 
 const modal = document.getElementById("modal"), frame = document.getElementById("frame");
 function openVideo(id, title){
-  frame.innerHTML = `<iframe src="https://www.youtube.com/embed/${id}?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${title}"></iframe>`;
+  frame.innerHTML = `<iframe src="https://www.youtube.com/embed/${id}?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="${title}"></iframe>`;
   document.getElementById("mtitle").textContent = title;
   document.getElementById("ylink").href = "https://youtu.be/"+id;
   modal.classList.add("open"); document.body.style.overflow="hidden";
